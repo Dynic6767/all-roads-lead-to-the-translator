@@ -1,1 +1,2 @@
-token = "8594973820:AAGwAwppWbdN2R-ESVJp_IFJVZKUq1S1DQw"
+token = "cheese"
+
